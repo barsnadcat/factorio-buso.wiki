@@ -14,4 +14,5 @@ Startin position: bus is empty
 1. Find most common recipe
 2. Mark it as outputin to bus
 3. Add it's outputs to bus
+4. When do we stop? If bus is too big
 
